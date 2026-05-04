@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="song1" src="music/song1.mp3"></audio>
+<audio id="song2" src="music/song2.mp3"></audio>
+
+<!-- 💖 HEARTS -->
+<div class="hearts"></div>
+
+<!-- 🌟 LEVEL 1 -->
+<div id="level1" class="level active">
+    <h1>💖 A Special Surprise</h1>
+    <button class="btn" onclick="nextLevel(2)">Open Now 🔓</button>
+</div>
+
+<!-- 💌 LEVEL 2 -->
+<div id="level2" class="level">
+
+    <h2>💙 Hi Renu</h2>
+    <p id="introMsg"></p>
+
+    <div id="gift" onclick="openGift()">🎁</div>
+
+    <p id="msg"></p>
+
+    <div id="reveal" class="hidden">
+        <h2>💖 Surprise Unlocked!</h2>
+        <p>Happy Birthday 🎂💙</p>
+    </div>
+
+</div>
+
+<!-- 📸 LEVEL 3 -->
+<div id="level3" class="level">
+
+    <div class="frame">
+        <img id="slide" src="images/img1.jpg">
+    </div>
+
+</div>
+
+<!-- 🕯️ LEVEL 4 -->
+<div id="level4" class="level">
+
+    <h2>🕯️ Make a Wish</h2>
+
+    <div class="candle-row">
+        <div class="candle" onclick="blowCandle(0)">🕯️</div>
+        <div class="candle" onclick="blowCandle(1)">🕯️</div>
+        <div class="candle" onclick="blowCandle(2)">🕯️</div>
+    </div>
+
+    <p id="candleMsg"></p>
+
+</div>
+
+<!-- 💖 LEVEL 5 -->
+<div id="level5" class="level">
+
+    <h2>💖 Wishes</h2>
+
+    <p>
+        💙 Stay happy always<br>
+        🌸 Keep smiling forever<br>
+        ✨ Achieve all dreams
+    </p>
+
+    <button class="btn" onclick="nextLevel(6)">Final Surprise ➡️</button>
+
+</div>
+
+<!-- 🧸 LEVEL 6 -->
+<div id="level6" class="level final">
+
+    <div class="big-teddy">🧸🤗🧸</div>
+
+    <img src="images/final.jpg" class="final-img">
+
+    <h2>💖 Thank You Renu 💖</h2>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
